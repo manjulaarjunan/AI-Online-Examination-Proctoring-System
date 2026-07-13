@@ -1,9 +1,9 @@
 # AI-Based Online Examination and Smart Proctoring System
 
 ## Overview
-This project is an AI-powered Online Examination System developed using Java Spring Boot. It provides secure online examinations with smart proctoring features for monitoring suspicious activities during exams.
+AI-powered Online Examination System developed using Java Spring Boot for secure online examinations with smart proctoring.
 
-## Technologies Used
+## Technologies
 - Java
 - Spring Boot
 - Spring Security
@@ -12,25 +12,34 @@ This project is an AI-powered Online Examination System developed using Java Spr
 - Maven
 
 ## Features
-- Admin Login
-- Student Login
+- Student Registration & Login
+- Admin Dashboard
 - Question Bank Management
 - Online Examination
-- Timer-Based Exams
+- Timer-Based Exam
 - Result Generation
 - Smart Proctoring
 - Role-Based Authentication
 
-## Project Structure
-- Backend: Spring Boot
-- Database: MySQL
-- Build Tool: Maven
+## Database
+MySQL
 
-## Future Enhancements
-- Face Recognition
-- AI Cheating Detection
-- Email Notifications
-- Performance Analytics
+## Screenshots
+
+### Student Login
+![Student Login](studentlogin.png)
+
+### Student Dashboard
+![Student Dashboard](studentdashboard.png)
+
+### Question Management
+![Question Management](questionmanagement.png)
+
+### Result
+![Result](result.png)
+
+### Report
+![Report](report.png)
 
 ## Author
 **Manjula A**
