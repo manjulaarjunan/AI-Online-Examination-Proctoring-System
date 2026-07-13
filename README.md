@@ -23,8 +23,13 @@ AI-powered Online Examination System developed using Java Spring Boot for secure
 
 ## Database
 MySQL
-
 ## Screenshots
+
+### Admin Login
+![Admin Login](adminlogin.png)
+
+### Admin Dashboard
+![Admin Dashboard](admindashboard.png)
 
 ### Student Login
 ![Student Login](studentlogin.png)
@@ -35,11 +40,15 @@ MySQL
 ### Question Management
 ![Question Management](questionmanagement.png)
 
+### AI Proctoring Logs
+![AI Proctoring Logs](aiproctoringlogs.png)
+
 ### Result
 ![Result](result.png)
 
 ### Report
 ![Report](report.png)
+
 
 ## Author
 **Manjula A**
